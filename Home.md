@@ -4,6 +4,6 @@ We're currently in the planning phase and are accepting people excited to solve 
 
 This wiki is to serve as the main source of documentation, give a more granular scope of contribution guidelines, and track individual preferences to how they can contribute, when they are available, and their specific expertise regarding programming languages, PM tools, frameworks, etc. 
 
-| [About](#) | [Community](#) | [Documentation](#) | 
+| [About](#) | [Community](https://github.com/BPerry24/OpenVentilatorRegistry/wiki/Community-Directory) | [Documentation](#) | 
 | ----------- | ----------- | ---------- |
 | Introducing the project - what it is and why we did it | Community directory - who's contributing, their expertise, and when they're available | Detailed technical documentation on the project. |

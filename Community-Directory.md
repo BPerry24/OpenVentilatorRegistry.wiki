@@ -1,6 +1,6 @@
 Join the slack community [here](https://join.slack.com/t/ovr-project/shared_invite/zt-d0qld5rq-RDeKgJPyIALLeiwW05fNZA)
 
-| Name | Strengths | Availability/Timezone |
+| Name | Proficiencies | Availability/Timezone |
 | ----------- | ----------- | ----------|
 | [Jordan Rosenfeld](https://github.com/jordan-rosenfeld)* | Backend, .Net | **Evenings** PST |
 | [Kevin Connolly](https://github.com/wintercarver)* | PM, Data Science |  6pm - 10pm PST |
